@@ -1,0 +1,26 @@
+Mirror Image of a Matrix
+
+Description
+
+This Java program accepts a square matrix of order M × M, where M must be greater than 2 and less than 20.
+
+It performs the following operations:
+
+1. Displays the original input matrix.
+2. Creates a mirror image of the input matrix.
+3. Displays the resulting mirror image matrix.
+
+The mirror image is created by reversing the order of elements in each row of the original matrix.
+
+Concepts Used
+
+- Two-Dimensional Arrays
+- Java Methods
+- Nested For Loops
+- Array Indexing
+- Matrix Manipulation
+- Scanner Class for User Input
+
+Learning Outcome
+
+Practised array manipulation, reversing elements in rows, and working with two-dimensional arrays in Java.
