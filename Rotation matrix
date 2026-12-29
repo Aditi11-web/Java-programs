@@ -1,0 +1,27 @@
+90-Degree Clockwise Matrix Rotation
+
+Description
+
+This Java program accepts a square matrix of order M × M, where M must be greater than 2 and less than 10.
+
+It performs the following operations:
+
+1. Displays the original matrix.
+2. Rotates the matrix 90 degrees clockwise.
+3. Displays the rotated matrix.
+4. Calculates the sum of the four corner elements of the rotated matrix.
+
+Concepts Used
+
+- Two-Dimensional Arrays
+- Java Methods
+- Nested For Loops
+- Matrix Rotation
+- Array Indexing
+- Conditional Statements
+- Scanner Class for User Input
+
+Learning Outcome
+
+Practised matrix manipulation, two-dimensional arrays, methods, and logical problem-solving in Java.
+
