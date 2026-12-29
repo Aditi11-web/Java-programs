@@ -1,0 +1,29 @@
+Symmetric Matrix and Diagonal Sum
+
+Description
+
+This Java program accepts a square matrix of order M × M, where M must be greater than 2 and less than 20.
+
+It performs the following operations:
+
+1. Displays the original matrix.
+2. Checks whether the given matrix is symmetric or not.
+3. Calculates the sum of the left diagonal elements.
+4. Calculates the sum of the right diagonal elements.
+
+A square matrix is symmetric if the element at the ith row and jth column is equal to the element at the jth row and ith column.
+
+Concepts Used
+
+- Two-Dimensional Arrays
+- Java Methods
+- Boolean Functions
+- Nested For Loops
+- Matrix Symmetry
+- Diagonal Elements
+- Conditional Statements
+
+Learning Outcome
+
+Practised matrix symmetry checking, diagonal traversal, array indexing, and mathematical operations in Java.
+
