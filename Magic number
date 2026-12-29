@@ -1,0 +1,25 @@
+Composite Magic Number
+
+Description
+
+This Java program accepts two positive integers M and N, where M is less than N.
+
+It identifies all composite magic numbers within the given range and displays them along with their frequency.
+
+A composite number has more than two factors.
+
+A magic number is a number whose repeated sum of digits eventually becomes 1.
+
+Concepts Used
+
+- Java Methods
+- Boolean Functions
+- For Loop and While Loop
+- Conditional Statements
+- Digit Sum
+- Mathematical Operations
+- Composite Number Checking
+
+Learning Outcome
+
+Practised number properties, logical conditions, methods, and mathematical problem-solving in Java.
