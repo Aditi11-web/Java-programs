@@ -1,0 +1,23 @@
+Upper and Lower Triangular Matrix
+
+Description
+
+This Java program accepts a square matrix of order M × M, where M must be greater than 2 and less than 10.
+
+It performs the following operations:
+
+1. Displays the original matrix.
+2. Displays the upper triangular matrix, including diagonal elements.
+3. Displays the lower triangular matrix, excluding diagonal elements.
+
+Concepts Used
+
+- Two-Dimensional Arrays
+- Nested For Loops
+- Matrix Operations
+- Conditional Statements
+- Scanner Class for User Input
+
+Learning Outcome
+
+Practised two-dimensional arrays, nested loops, matrix traversal, and conditional logic in Java.
